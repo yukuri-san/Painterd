@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- 描画アプリ用 viewport：二重タップズームやピンチの誤作動を防ぐため user-scalable=no。
+         代わりにアプリ内ズーム（ピンチ／ホイール／フィットボタン）を用意している -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>Painterd | Wordの手書き版</title>
+    <meta name="description" content="Wordの手書き版。用紙サイズを指定してペンで書ける文書・お絵描きアプリ。保存はPSD、書き出しはPNG/JPEG/WebP/PDF対応。" />
+    <!-- バージョン情報（ビルド時に vite.config.ts が実値へ置換する） -->
+    <meta name="generator" content="Painterd %APP_VERSION%" />
+    <meta name="painterd:app-version" content="%APP_VERSION%" />
+    <meta name="painterd:build-version" content="%BUILD_VERSION%" />
+    <meta name="painterd:build-date" content="%BUILD_DATE%" />
+    <meta name="painterd:sw-cache" content="%SW_CACHE_NAME%" />
+    <meta name="version" content="%APP_VERSION%" />
+    <!-- PWA -->
+    <link rel="manifest" href="/Painterd/manifest.webmanifest" />
+    <meta name="theme-color" content="#262b33" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Painterd" />
+    <!-- アイコンは PNG で統一（iPad/iPhone は SVG の apple-touch-icon を読まないため） -->
+    <link rel="icon" type="image/png" sizes="48x48" href="/Painterd/icon-48.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/Painterd/icon-192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/Painterd/apple-touch-icon.png" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
